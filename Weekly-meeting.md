@@ -8,7 +8,8 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 
 * Index schema subscription counters.
 * Perf regression.
-* Operational wiki page. 
+* Operational wiki page.
+* Sharing memory with the engine. 
 
 # Past meetings
 ---
