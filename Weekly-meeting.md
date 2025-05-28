@@ -10,5 +10,5 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 
 # Past meetings
 
-[5/28/25](https://github.com/valkey-io/valkey-search/wiki/5-28-25-Meeting)
+* [5/28/25](https://github.com/valkey-io/valkey-search/wiki/5-28-25-Meeting)
 ---
