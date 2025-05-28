@@ -6,6 +6,9 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 
 # Next agenda
 
-TBD
+* Index schema subscription counters.
+* Perf regression.
+* Operational wiki page. 
 
 # Past meetings
+---
