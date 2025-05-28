@@ -10,6 +10,7 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 * Perf regression.
 * Operational wiki page.
 * Sharing memory with the engine. 
+* 6/11 Seattle Working Session
 
 # Past meetings
 ---
