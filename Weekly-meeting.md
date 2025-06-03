@@ -6,7 +6,8 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 
 # Next agenda (2025-06-4)
 
-* ?
+* Valkey-search 1.0 build issues for valkey-extensions
+* How to add items to 1.1.0 project
 
 # Past meetings
 
