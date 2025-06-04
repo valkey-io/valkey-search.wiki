@@ -8,7 +8,7 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 
 * Valkey-search 1.0 build issues for valkey-extensions
 * How to add items to 1.1.0 project
-* Valkey-search 1.0.1 release date and scope.
+* Valkey-search 1.0.1 release scope and date.
 
 # Past meetings
 
