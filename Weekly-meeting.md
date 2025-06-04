@@ -4,11 +4,28 @@ We typically have a weekly meeting every Wednesday at 8:00 Pacific time.
 # Core team syncs
 Given the geographic distribution of the team, we are trying to keep the attendance small and we are currently not publishing a public invite. The meetings is open to those that have a topic to discuss though, simply add a request to discuss it in an issue and we will get you the invite.
 
-# Next agenda (2025-06-4)
+# Next agenda (2025-06-14)
 
-* Valkey-search 1.0 build issues for valkey-extensions
-* How to add items to 1.1.0 project
-* Valkey-search 1.0.1 release scope and date.
+_F2F Working Session starts at 9:30am PDT at AWS Building "Nitro North" in Seattle. [Map](https://maps.app.goo.gl/x4KeD2Ehfr1JTBvp9)
+
+* Review of in-progress activities
+   - Blog
+   - 1.0.1 Release Update
+   - Shared Memory
+   - Aggregation
+   - Consistency
+* Review RFC and Use-Cases for TEXT search [RFC](https://github.com/valkey-io/valkey-search/pull/12)
+* Review TEXT search design [Design](https://github.com/valkey-io/valkey-search/pull/46)
+   - Query Parser Rework Proposal (Karthik)
+   - Ingestion Pipeline
+      + Languages
+   - Index Structures
+   - Query Operators
+      + Word Match
+      + Phrase Match
+      + Fuzzy Match
+      + Timeout
+
 
 # Past meetings
 
