@@ -6,7 +6,7 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 
 # Next agenda (2025-06-14)
 
-_F2F Working Session starts at 9:30am PDT at AWS Building "Nitro North" in Seattle. [Map](https://maps.app.goo.gl/x4KeD2Ehfr1JTBvp9)
+_F2F Working Session starts at 9:30am PDT at AWS Building "Nitro North" in Seattle_. [Map](https://maps.app.goo.gl/x4KeD2Ehfr1JTBvp9)
 
 * Review of in-progress activities
    - Blog
