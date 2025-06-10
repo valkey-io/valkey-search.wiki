@@ -25,6 +25,9 @@ _F2F Working Session starts at 9:30am PDT at AWS Building "Nitro North" in Seatt
       + Phrase Match
       + Fuzzy Match
       + Timeout
+   - Development Methodology
+     + Code Merging Strategy
+     + Test Development Strategy
 
 
 # Past meetings
