@@ -46,7 +46,8 @@ Semantic versioning is good. Module should check against the core. Search releas
 ## Roadmap 1.1 (after valkey 9 GA)
 1. Shared Memory
 2. Aggregation
-3. Consistency improvements.
+3. Consistency improvements
+4. Eliminate Vector requirement in search.
 
 
 
