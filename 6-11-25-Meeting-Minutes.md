@@ -11,5 +11,27 @@ Should be able to cut the official 1.0.1 later today (Qu).
 ## Shared Memory
 Believe that engine change will be published end of next week. This is has been discussed with TSC and Yair believes the design is oked. Targeting the 9.0 Valkey Release. Using a ref-counting approach. Need to modify valkey-search to properly do cosine with un-normalized vectors (as discussed between yair and allen). Yair will write a short description as a design doc and PR that. 
 
+## Projects Administration
+Projects get created under the valkey-search sub-repo and aren't publicly visible. Madelyn is reconfiguring the visibility control. 
+
+## Aggregation
+ALllen update the status. Future parallelism. Extension of functions / data types. Use-cases for future expansion.
+
+## Consistency
+For backfill issue, we agree to have the decoration. The default will be configurable. Agreed that a separate error for non-partial when a backfill is still in progress.
+
+Jacob believes that full save/restore is required to make this consistency stuff work (including mutation queue and all indexes). There's a backfill on rdbload.
+
+w.r.t. global consistency, Jim believes we should move to doing the broadcast on the FT.CREATE operations and maybe on FT.INFO also.
+Jacob proposes a more generic Valkey core operation for long-running operations. That kicked off a lot of discussion and he'll write up a proposal.
+
+Adding decoration for search consistency is agreed. Details are TBD.
+
+
+
+
+
+
+
 
 
