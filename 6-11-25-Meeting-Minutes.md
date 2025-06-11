@@ -25,7 +25,28 @@ Jacob believes that full save/restore is required to make this consistency stuff
 w.r.t. global consistency, Jim believes we should move to doing the broadcast on the FT.CREATE operations and maybe on FT.INFO also.
 Jacob proposes a more generic Valkey core operation for long-running operations. That kicked off a lot of discussion and he'll write up a proposal.
 
+Allen will writeup a more coherent set of consistency fixes/improvements.
+
 Adding decoration for search consistency is agreed. Details are TBD.
+
+## Full Text
+significant discussions about potential time/space optimizations.
+Need to update for 100K indexes.
+
+The RFC needs updating with example search operations.
+
+Concern about the space consumption was expressed. 
+
+## Branching
+feature branch in valkey-search. Merging to the feature-branch is controlled through an access list.
+
+## Releases
+Semantic versioning is good. Module should check against the core. Search releases don't need to support older Valkey versions -- optional.
+
+## Roadmap 1.1 (after valkey 9 GA)
+1. Shared Memory
+2. Aggregation
+3. Consistency improvements.
 
 
 
