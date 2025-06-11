@@ -1,0 +1,8 @@
+## Introductions
+
+## Blog
+Author's say Blog is done, needs to be converted to markdown and made into a PR. Yair will convert to markdown and submit a PR today. Yair suggests a blog post monthly. Need a topic list will make an issue out of it -- Yair will do it.
+
+## 1.0.1 Release
+Release cut, but didn't build on docker containers. Just merged all of main into 1.0. Qu created the release notes. Waiting for confirmation on build is OK. Appears to be a gap in automation, need to update valkey-extensions on each release and that's where the failure was. Merged a fix last nite, should be OK in the valkey-search repo.
+
