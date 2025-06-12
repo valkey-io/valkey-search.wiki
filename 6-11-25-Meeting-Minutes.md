@@ -67,11 +67,14 @@ feature branch in valkey-search. Merging to the feature-branch is controlled thr
 ## Releases
 Semantic versioning is good. Module should check against the core. Search releases don't need to support older Valkey versions -- optional.
 
+## Query Parser
+Agreed to stay with recursive descent and not provide generic support for Query Modifying Attributes (QMA). Karthik will estimate time.
+
 ## Roadmap 1.1 (after valkey 9 GA)
 1. Shared Memory
 2. Aggregation
 3. Consistency improvements
-4. Eliminate Vector requirement in search.
+4. Eliminate Vector requirement in search (Query processor)
 
 
 
