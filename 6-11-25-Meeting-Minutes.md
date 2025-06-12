@@ -1,3 +1,27 @@
+# Agenda
+* Review of in-progress activities
+   - Blog
+   - 1.0.1 Release Update
+   - Shared Memory
+   - Aggregation
+   - Consistency
+* Review RFC and Use-Cases for TEXT search [RFC](https://github.com/valkey-io/valkey-search/pull/12)
+* Review TEXT search design [Design](https://github.com/valkey-io/valkey-search/pull/46)
+   - Query Parser Rework Proposal (Karthik)
+   - Ingestion Pipeline
+      + Languages
+   - Index Structures
+   - Query Operators
+      + Word Match
+      + Phrase Match
+      + Fuzzy Match
+      + Timeout
+   - Development Methodology
+     + Code Merging Strategy
+     + Test Development Strategy
+
+
+
 ## Introductions
 
 ## Blog
