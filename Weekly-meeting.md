@@ -6,7 +6,7 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 
 # Next agenda (2025-07-02)
 
-1. Timeouts and partial results.
+1. [Timeouts and partial results.] (https://github.com/valkey-io/valkey-search/issues/201)
 
 
 # Past meetings
