@@ -4,7 +4,9 @@ We typically have a weekly meeting every Wednesday at 8:00 Pacific time.
 # Core team syncs
 Given the geographic distribution of the team, we are trying to keep the attendance small and we are currently not publishing a public invite. The meetings is open to those that have a topic to discuss though, simply add a request to discuss it in an issue and we will get you the invite.
 
-# Next agenda (2025-07-09)
+# Next agenda (2025-07-016)
+
+* Discuss Valkey 9 delivery plan
 
 
 # Past meetings
@@ -15,4 +17,5 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 * [6/18/25](https://github.com/valkey-io/valkey-search/wiki/Meeting-notes-on-6-18-25)
 * [6/25/25](https://github.com/valkey-io/valkey-search/wiki/6-25-25-Meeting)
 * [7/2/25](https://github.com/valkey-io/valkey-search/wiki/Minutes-of-7-2-25-Meeting)
+* [7/9/25] (https://github.com/valkey-io/valkey-search/wiki/Meeting-Notes-7-9-2025)
 ---
