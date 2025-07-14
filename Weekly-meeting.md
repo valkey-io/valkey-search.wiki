@@ -6,6 +6,7 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 
 # Next agenda (2025-07-016)
 
+* Knowledge sharing on RDB reload sequence.
 * Discuss Valkey 9 delivery plan
 
 
