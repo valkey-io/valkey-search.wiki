@@ -8,6 +8,7 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 
 * Jacob to report on Valkey 9 / Search 1.1 release date
 * Yair update on the memory sharing effort.
+* Discussion about back-porting the ACL and the CME filter fix. 
 
 # Past meetings
 
