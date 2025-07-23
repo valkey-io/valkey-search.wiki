@@ -7,8 +7,7 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 # Next agenda (2025-07-23)
 
 * Jacob to report on Valkey 9 / Search 1.1 release date
-* Yair update on the memory sharing effort.
-* Discussion about back-porting the ACL and the CME filter fix. 
+
 
 # Past meetings
 
@@ -18,6 +17,7 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 * [6/18/25](https://github.com/valkey-io/valkey-search/wiki/Meeting-notes-on-6-18-25)
 * [6/25/25](https://github.com/valkey-io/valkey-search/wiki/6-25-25-Meeting)
 * [7/2/25](https://github.com/valkey-io/valkey-search/wiki/Minutes-of-7-2-25-Meeting)
-* [7/9/25] (https://github.com/valkey-io/valkey-search/wiki/Meeting-Notes-7-9-2025)
-* [7/16/25] (https://github.com/valkey-io/valkey-search/wiki/Weekly-meeting)
+* [7/9/25](https://github.com/valkey-io/valkey-search/wiki/Meeting-Notes-7-9-2025)
+* [7/16/25](https://github.com/valkey-io/valkey-search/wiki/Weekly-meeting)
+* [7/23/25](https://github.com/valkey-io/valkey-search/wiki/Meetings-7-23-2025)
 ---
