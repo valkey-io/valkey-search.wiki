@@ -7,6 +7,7 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 # Next agenda (2025-07-23)
 
 * Jacob to report on Valkey 9 / Search 1.1 release date
+* Yair update on the memory sharing effort.
 
 # Past meetings
 
