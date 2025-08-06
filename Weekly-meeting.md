@@ -8,7 +8,7 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 
 * Jacob to report on Valkey 9 / Search 1.1 release date
 * Discuss 1.1 release of valkey-search
-
+* [Zvi & Uri] Memory usage tracking + with slot affinity (PR #265)
 
 # Past meetings
 
