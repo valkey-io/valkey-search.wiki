@@ -6,7 +6,9 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 
 # Next agenda (2025-08-13)
 
-* ?
+* valkey 9 issues. DB num != 0
+* Class renaming requested
+
 
 # Past meetings
 
