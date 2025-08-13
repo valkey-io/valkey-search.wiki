@@ -8,6 +8,7 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 
 * valkey 9 issues. DB num != 0
 * Class renaming requested
+* New release
 
 
 # Past meetings
