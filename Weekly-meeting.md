@@ -6,7 +6,7 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 
 # Next agenda (2025-08-20)
 
-* Fixing clang-tidy issues [See](https://github.com/valkey-io/valkey-search/pull/321) for details.
+* Fixing clang-tidy issues See [here](https://github.com/valkey-io/valkey-search/pull/321) for details.
 
 
 # Past meetings
