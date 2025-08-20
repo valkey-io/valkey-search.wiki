@@ -6,7 +6,7 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 
 # Next agenda (2025-08-27)
 
-* ?
+* Update on a patch release for 9.0, what fixes need to be retro fit?
 
 # Past meetings
 
