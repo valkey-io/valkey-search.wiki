@@ -7,6 +7,7 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 # Next agenda (2025-08-20)
 
 * Fixing clang-tidy issues See [here](https://github.com/valkey-io/valkey-search/pull/321) for details.
+* Should we continue to mirror RediSearch ft.info and the module info section reported fields?
 
 
 # Past meetings
