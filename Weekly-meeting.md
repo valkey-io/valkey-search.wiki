@@ -4,11 +4,9 @@ We typically have a weekly meeting every Wednesday at 8:00 Pacific time.
 # Core team syncs
 Given the geographic distribution of the team, we are trying to keep the attendance small and we are currently not publishing a public invite. The meetings is open to those that have a topic to discuss though, simply add a request to discuss it in an issue and we will get you the invite.
 
-# Next agenda (2025-08-20)
+# Next agenda (2025-08-27)
 
-* Fixing clang-tidy issues See [here](https://github.com/valkey-io/valkey-search/pull/321) for details.
-* Should we continue to mirror RediSearch ft.info and the module info section reported fields?
-
+* ?
 
 # Past meetings
 
@@ -23,4 +21,6 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 * [7/23/25](https://github.com/valkey-io/valkey-search/wiki/Meetings-7-23-2025)
 * [8/6/25](https://github.com/valkey-io/valkey-search/wiki/Minutes-of-8-6-2025-meeting)
 * [8/13/25](https://github.com/valkey-io/valkey-search/wiki/Minutes-from-8-13-2025)
+* [8/20/25](https://github.com/valkey-io/valkey-search/wiki/Minutes-from-8-20-25-Meeting)
+
 ---
