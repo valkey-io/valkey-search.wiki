@@ -9,7 +9,7 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 * Update on a patch release for 9.0, what fixes need to be retro fit?
 * Proposal for handling FT.INFO command extensibility and backward compatibility
 * Discuss a review of the Full-text project
-* Discuss Issue #344
+* Discuss Issue [#344](https://github.com/valkey-io/valkey-search/issues/344)
 
 # Past meetings
 
