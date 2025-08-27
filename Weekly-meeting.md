@@ -4,12 +4,10 @@ We typically have a weekly meeting every Wednesday at 8:00 Pacific time.
 # Core team syncs
 Given the geographic distribution of the team, we are trying to keep the attendance small and we are currently not publishing a public invite. The meetings is open to those that have a topic to discuss though, simply add a request to discuss it in an issue and we will get you the invite.
 
-# Next agenda (2025-08-27)
+# Next agenda (2025-09-03)
 
 * Update on a patch release for 9.0, what fixes need to be retro fit?
-* Proposal for handling FT.INFO command extensibility and backward compatibility
-* Discuss a review of the Full-text project
-* Discuss Issue [#344](https://github.com/valkey-io/valkey-search/issues/344)
+* Update on handling FT.INFO command extensibility and backward compatibility
 
 # Past meetings
 
@@ -25,5 +23,6 @@ Given the geographic distribution of the team, we are trying to keep the attenda
 * [8/6/25](https://github.com/valkey-io/valkey-search/wiki/Minutes-of-8-6-2025-meeting)
 * [8/13/25](https://github.com/valkey-io/valkey-search/wiki/Minutes-from-8-13-2025)
 * [8/20/25](https://github.com/valkey-io/valkey-search/wiki/Minutes-from-8-20-25-Meeting)
+* [8/27/25](https://github.com/valkey-io/valkey-search/wiki/Meeting-notes-8-27-25)
 
 ---
