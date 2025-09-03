@@ -2,7 +2,8 @@
 * [User Guide](https://github.com/valkey-io/valkey-search/wiki/User-Guide)
 * Weekly Meetings
   * [Meeting Info](https://github.com/valkey-io/valkey-search/wiki/Weekly-meeting)
-  * [2025-09-03 (next)](https://github.com/valkey-io/valkey-search/wiki/Weekly-meeting-2025-09-03)
+  * [2025-09-10 (next)](https://github.com/valkey-io/valkey-search/wiki/Weekly-meeting-2025-09-10)
+  * [2025-09-03](https://github.com/valkey-io/valkey-search/wiki/Weekly-meeting-2025-09-03)
   * [2025-08-27](https://github.com/valkey-io/valkey-search/wiki/Meeting-notes-8-27-25)
   * [2025-08-20](https://github.com/valkey-io/valkey-search/wiki/Minutes-from-8-20-25-Meeting)
   * [2025-08-13](https://github.com/valkey-io/valkey-search/wiki/Minutes-from-8-13-2025)
