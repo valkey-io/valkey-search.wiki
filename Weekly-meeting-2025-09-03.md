@@ -12,3 +12,10 @@
 * Discussion on symbol collision between JSON and Search
   * Need to hide unnecessary symbols - is there a way to get debug symbols without exposing them all globally?
   * @zvi-code to file an issue
+
+# Decisions
+* <h2 id="info_compatibility">Guidance for valkey-search info fields</h2>
+The core principle for compatibility between Valkey-search and RediSearch is to prioritize clear and accurate information over a one-to-one duplication of every field. The following applies to both the search module INFO section and the FT.INFO response fields:
+1. <b>Valkey-search info fields may differ from Redisearch:</b> valkey-search may provide fields which are not available in Redisearch and vise-versa.
+2. <b>Do not use placeholder fields with dummy values</b>: Mimicking RediSearch's output by including placeholder fields with fake values is a bad practice. It can lead to confusion and make it difficult to monitor the system accurately, creating potential issues for observability and debugging.
+3. <b>Use the same field names for the same metrics:</b> For any metric that is identical in both valkey-search and RediSearch, the field name should be the same.
