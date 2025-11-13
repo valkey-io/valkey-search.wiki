@@ -4,12 +4,5 @@ We typically have a weekly meeting every Thursday at 8:00 Pacific time. You can 
 
 * Agenda
 
-Status of:
-
-1. Shared Memory Core PR
-2. SaveRestore redo
-3. DBnum != 0 fix
-4. Atomic Slot Migration
-5. Throttling for ASM.
 
 
