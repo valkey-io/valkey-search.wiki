@@ -1,5 +1,6 @@
 * [Home](https://github.com/valkey-io/valkey-search/wiki)
 * [User Guide](https://github.com/valkey-io/valkey-search/wiki/User-Guide)
+* [Theory of Operation __Under Construction__](https://github.com/valkey-io/valkey-search/wiki/Theory-of-Operation) 
 * Weekly Meetings
   * [Meeting Info](https://github.com/valkey-io/valkey-search/wiki/Weekly-meeting)
   * [2025-12-04](https://github.com/valkey-io/valkey-search/wiki/Meeting-minutes-for-12-4-2025)
