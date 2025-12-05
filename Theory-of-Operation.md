@@ -32,10 +32,9 @@ In CMD, the second phase (index search) operates by blocking the client (except 
 
 ### CME Operation
 
-In CME, the second and third phases must be performed by each shard in the cluster. At the completion of the first phase, the originating node (aka the coordinating node) packages the query plan and issues a gRPC request to all other shards in the cluster (randomly selecting between primaries and replicas to perform load balancing). Each shard has a gRPC receiver thread that receives the request and submits the query to the local index subsystem. Once the query has completed, phase three is executed on the main thread, fetching the contents of the local keys from phase two. The results from phase three are transmitted back to the coordinating node, which merges the responses from all shards and queues the integrated result to the main thread for the processing of phase four.
+In CME, the second and third phases must be performed by each shard in the cluster. At the completion of the first phase, the originating node (aka the coordinating node) packages the query plan and issues a gRPC request to all other shards in the cluster (randomly selecting between primaries and replicas to perform load balancing when the originating client is in _readonly_ mode). Each shard has a gRPC receiver thread that receives the request and submits the query to the local index subsystem. Once the query has completed, phase three is executed on the main thread, fetching the contents of the local keys from phase two. The results from phase three are transmitted back to the coordinating node, which merges the responses from all shards and queues the integrated result to the main thread for the processing of phase four.
 
-For query operations, the system prioritizes consistency over availability. If a shard fails its portion of the operation, the coordinating node will repeat that operation until the timeout is reached — at which point the command is terminated with an error.
-[Image: Untitled diagram-2025-01-09-022151.png]
+For query operations, the issues of consistency and availability must be addressed. The FT.INFO, FT.SEARCH and FT.AGGREGATE operations all have syntactic decorations to control their behavior when faced with consistency and availability issues.
 
 ## Metadata Subsystem
 
