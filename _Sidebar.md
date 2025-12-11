@@ -4,6 +4,7 @@
 * [Developer Notes](https://github.com/valkey-io/valkey-search/wiki/Design-and-Developer-Notes)
 * Weekly Meetings
   * [Meeting Info](https://github.com/valkey-io/valkey-search/wiki/Weekly-meeting)
+  * [2025-12-11](https://github.com/valkey-io/valkey-search/wiki/Meeting-notes-from-12%E2%80%9011%E2%80%902025)
   * [2025-12-04](https://github.com/valkey-io/valkey-search/wiki/Meeting-minutes-for-12-4-2025)
   * [2025-11-20](https://github.com/valkey-io/valkey-search/wiki/Meeting-minutes-11%E2%80%9020%E2%80%902025)
   * [2025-11-13](https://github.com/valkey-io/valkey-search/wiki/11%E2%80%9013%E2%80%902025-Meeting-Minutes)
