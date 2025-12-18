@@ -7,4 +7,7 @@ We typically have a weekly meeting every Thursday at 8:00am Pacific time. You ca
 
 * Agenda
 
+* 1.1 release update
+* Shared memory Update
 * Reducing filtering operations
+
