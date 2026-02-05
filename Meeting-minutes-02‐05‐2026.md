@@ -1,0 +1,7 @@
+The shared memory work that Yair has been working on was discussed. Discussion focused on the save/restore issues for the shared memory format, especially around the ordering of the reload so that we're certain that a fully loaded system can be restored within the same memory footprint without temporarily exceeding available memory (and thus causing swapping/paging). 
+
+The state of the SORTBY implementation PR was discussed. The failure suggested a bug in the underlying compatibility test suite (this was later shown to be incorrect -- it's a problem in the implementation).
+
+Substantial discussion around memory limitations for query commands. Specifically FT.SEARCH and FT.AGGREATE. Today, the have DENY_OOM on them, it was decided that removing these to align them with other Valkey read-only commands was the right behavior. Separately the commands must be designed to limit the consumption of ephemeral memory. The full-text expansion primitives need to ensure that they are correctly bounding their results. Separately, we need to ensure that the expansion of query key results from the background threads to the fully realized outputs is also bounded. Some of this work was already done in earlier versions, but it's unclear if this was already caught on every path.
+
+Allen published a PR for some internal revisions of the command documentation. more will be coming. The hope is to complete the reference documentation in the next few days to get PRs internally reviewed and then submitted to the valkey.io docs repo next week.
