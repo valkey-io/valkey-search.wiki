@@ -2,6 +2,5 @@ We typically have a weekly meeting every Thursday at 8:00am Pacific time. You ca
 
 * Agenda
 
-* Review RC-1 status
-* Discuss governance going forward
+
 
