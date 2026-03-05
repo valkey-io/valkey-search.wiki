@@ -1,0 +1,12 @@
+- We plan to have the GO/NO GO decision for 1.2 on Monday at 10 AM PDT.
+- I (@karthiksubbarao) will create a document with the search team to help review this for the GO/NO GO decision for 1.2:
+  - Feature summary
+  - What is missing
+  - Known limitations
+  - What tests were done/not done
+  - Perf results
+- We will create a GitHub project for 1.0 and 1.1. 
+  - We need to do a scan of bug fixes which were not labeled as BUG or TO-BE-BACKPORTED and include them
+  - Need to discuss the support model for past versions
+  - Companies already released 1.1, so it needs to be maintained
+- We will have a meeting to discuss 1.3 a few weeks from now. What features/improvements to include.
