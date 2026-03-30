@@ -2,9 +2,7 @@ We typically have a weekly meeting every Thursday at 8:00am Pacific time. You ca
 
 * Agenda
 
-RC1 is here!
-
-Discuss release criteria and potential timeline.
+Discuss Roadmap
 
 
 
