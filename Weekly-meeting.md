@@ -2,7 +2,9 @@ We typically have a weekly meeting every Thursday at 8:00am Pacific time. You ca
 
 * Agenda
 
-Discuss Roadmap
+# Discuss Roadmap
+# Repo Permissions
+
 
 
 
