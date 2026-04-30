@@ -8,7 +8,7 @@ Yair suggested we unleash claude on a generalized bug hunt. Allen wondered if th
 
 Karthik shows a performance issue with Tags and a fix, which needs review.
 
-Yair talked about performance issue with vector vs. Redisearch. Khwaja (Momento) did some benchmarking. Discovered that the SIMD optimizations weren't enabled by default. Fixing this reduced the delta from 2x to about 15%. Moving to larger vector sizes narrows the gap. Our single query latency was very bad, but throughput was better. But still down about 15%. Yair plans to dig into this after Unlocked next week and his work on shared memory. Allen wonders whether the chunking or lack of huge pages isn't the root issue here.
+Yair talked about performance issue with vector vs. Redisearch. Khawaja (Momento) did some benchmarking. Discovered that the SIMD optimizations weren't enabled by default. Fixing this reduced the delta from 2x to about 15%. Moving to larger vector sizes narrows the gap. Our single query latency was very bad, but throughput was better. But still down about 15%. Yair plans to dig into this after Unlocked next week and his work on shared memory. Allen wonders whether the chunking or lack of huge pages isn't the root issue here.
 
 Talked about improving the test time by using different base classes in the integration tests so that we don't restart the server on every test. Sounds like a job for AI. Improving the github framework so that an LLM looks for cases of this would be helpful.
 
