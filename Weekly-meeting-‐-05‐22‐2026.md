@@ -8,3 +8,7 @@ Another issue was the specific version of Redisearch that would be used to drive
 
 Kartik mentioned that a performance dashboard would be coming soon. After some discussion, running in periodically (once a day?) was considered adequate.
 
+Yair stated he was very close to completing the PR for shared memory.
+
+There was discussion about future Roadmap. The current plan of a 2.0 to coincide with the core 10.x release was discussed. This release would rely on 10.x core enhancements to improve the performance of result generation (a huge bottleneck right now). The possibility of a 1.3 interim release that would be based on 9.x core was also discussed as a possibility. Also discussed was formalizing the idea that only even numbered minor releases would be LTS. Thus 1.1 would have already been eclipsed by 1.2 and the future 1.3 would be eclipsed by 2.0. Allen agreed to write this down.
+
