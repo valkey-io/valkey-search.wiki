@@ -6,6 +6,8 @@ We typically have a weekly meeting every Thursday at 8:00am Pacific time. You ca
 
 * Array extensions to expression handling https://github.com/valkey-io/valkey-doc/pull/444
 * More discussion on compatibility and versioning
+** What version of Redisearch?
+** What CPU versions for the bundle?
 * Update on shared memory
 
 
