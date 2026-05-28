@@ -1,0 +1,3 @@
+Discussion about the array pr. Allen and Yair described a superceding vision of extending FT.AGGREGATE with a new stage. Allen will write up an RFC for this.
+
+Eshe joined. Intel has a POC extension with two different quantization/compression schemes. Working on benchmarks maybe available in second week in June. Have internal review cycles to be able to publish performance data. This contribution will be 100% open source under the existing license (BSD). The issue of how to deal with the proprietary binary acceleration of the quantization algorithm won't be required for this contribution -- that will get addressed later.
