@@ -3,7 +3,7 @@ We typically have a weekly meeting every Thursday at 8:00am Pacific time. You ca
 
 # Agenda
 
-* Maintainers definition
+* Maintainers and Governance definition [PR-Here](https://github.com/valkey-io/valkey-search/pull/1102)
 * Thread Safety and switching to clangd
 
 
