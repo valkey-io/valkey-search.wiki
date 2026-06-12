@@ -3,9 +3,8 @@ We typically have a weekly meeting every Thursday at 8:00am Pacific time. You ca
 
 # Agenda
 
-* Maintainers and Governance definition [PR-Here](https://github.com/valkey-io/valkey-search/pull/1102)
-* Thread Safety and switching to clangd
-* Slack Channels #valkey-search and #valkey-search-module, combine?
+* Maintainers and Governance definition [PR-Here](https://github.com/valkey-io/valkey-search/pull/1102) 
+* Intel plans to present SVS at the 6/25 meeting. Please plan to attend!
 
 
 
