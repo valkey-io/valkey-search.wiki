@@ -4,7 +4,7 @@ We typically have a weekly meeting every Thursday at 8:00am Pacific time. You ca
 # Agenda
 
 * Discussion about 1.2.1 release contents and cutoff date.
-* Intel plans to present SVS at the 6/25 meeting. Please plan to attend!
+* Discuss release plans.
 
 
 
