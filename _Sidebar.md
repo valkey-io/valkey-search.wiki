@@ -5,6 +5,7 @@
 * Weekly Meetings
   * [Meeting Info](https://github.com/valkey-io/valkey-search/wiki/Weekly-meeting)
   * [2026-08-13](https://github.com/valkey-io/valkey-search/wiki/2026%E2%80%9008%E2%80%9013)
+  * [2026-08-06](https://github.com/valkey-io/valkey-search/wiki/Meeting-minutes-08%E2%80%9006%E2%80%902026)
   * [2026-07-23](https://github.com/valkey-io/valkey-search/wiki/Meeting-minutes-07%E2%80%9023%E2%80%902026)
   * [2026-07-09](https://github.com/valkey-io/valkey-search/wiki/weekly-minutes-07%E2%80%9009%E2%80%902026)
   * [2026-07-02](https://github.com/valkey-io/valkey-search/wiki/Minutes-from-07%E2%80%9002%E2%80%902026-meeting)
