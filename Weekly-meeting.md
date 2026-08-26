@@ -5,6 +5,7 @@ We typically have a weekly meeting every Thursday at 8:00am Pacific time. You ca
 
 * Discussion about multi-language RFC.
 * update release plans.
+* changes for modules global defrag callback API https://github.com/valkey-io/valkey/pull/4487
 
 
 
