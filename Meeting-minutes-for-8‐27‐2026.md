@@ -1,0 +1,1 @@
+RFC for multi-language support. It has differences between Redisearch and what's being implemented now: https://github.com/valkey-io/valkey-search/pull/1279
